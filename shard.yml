@@ -1,0 +1,10 @@
+name: ara6159
+version: 0.1.0
+authors:
+  - allyxzs
+description: "ARA 6159 · Curator · Festivals & Celebrations — Crystal core, local-first, trilingual (EN/PT/ES) leisure agent"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6159:
+    main: src/main.cr
