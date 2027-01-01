@@ -1,0 +1,33 @@
+{
+ "n": 6159,
+ "name": "Celebration Curator",
+ "function": "Plan celebrations worth remembering, without the rush",
+ "palette": "#fde68a",
+ "layout": "journal",
+ "port": 61590,
+ "defaults": [
+  18.0,
+  5.0,
+  1.0,
+  9.0
+ ],
+ "result": [
+  13.0,
+  1.44,
+  14.0,
+  27.78
+ ],
+ "inputs": [
+  "Celebrations planned",
+  "Celebrations already held",
+  "Celebrations per month",
+  "Months left"
+ ],
+ "outputs": [
+  "Celebrations left",
+  "Needed per month",
+  "Projected celebrations",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"26\" y=\"26\" width=\"14\" height=\"6\" rx=\"3\" fill=\"#fde68a\" transform=\"rotate(30 33 29)\"/><rect x=\"76\" y=\"20\" width=\"14\" height=\"6\" rx=\"3\" fill=\"#fde68a\" transform=\"rotate(-24 83 23)\"/><circle cx=\"60\" cy=\"52\" r=\"9\" fill=\"#fde68a\"/><path d=\"M34 84 q13-16 26 0 q13 16 26 0\" stroke=\"#fde68a\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"30\" cy=\"62\" r=\"5\" fill=\"#fde68a\"/><circle cx=\"92\" cy=\"64\" r=\"5\" fill=\"#fde68a\"/></svg>"
+}
